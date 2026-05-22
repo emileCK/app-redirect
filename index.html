@@ -1,22 +1,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Télécharger l'app</title>
-</head>
-<body>
+<!-- Redirection AVANT même le chargement complet de la page -->
 <script>
-   const userAgent = navigator.userAgent || navigator.vendor;
-   const appStoreURL = "TON_LIEN_APP_STORE";
-   const playStoreURL = "TON_LIEN_GOOGLE_PLAY";
-   const fallbackURL = "TON_SITE_WEB";
-   if (/iPad|iPhone|iPod/.test(userAgent)) {
-     window.location.href = appStoreURL;
-   } else if (/android/i.test(userAgent)) {
-     window.location.href = playStoreURL;
+   var ua = navigator.userAgent;
+   if (/iPad|iPhone|iPod/.test(ua)) {
+     location.replace("https://apps.apple.com/ca/app/circle-k-couche-tard-recharge/id1605735142?l=fr-CA");
+   } else if (/android/i.test(ua)) {
+     location.replace("https://play.google.com/store/apps/details?id=com.driivz.ckca&hl=fr_CA");
    } else {
-     window.location.href = fallbackURL;
+     location.replace("");
    }
 </script>
-<p>Redirection en cours...</p>
-</body>
+</head>
+<body></body>
 </html>
