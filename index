@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Télécharger l'app</title>
+</head>
+<body>
+<script>
+   const userAgent = navigator.userAgent || navigator.vendor;
+   const appStoreURL = "TON_LIEN_APP_STORE";
+   const playStoreURL = "TON_LIEN_GOOGLE_PLAY";
+   const fallbackURL = "TON_SITE_WEB";
+   if (/iPad|iPhone|iPod/.test(userAgent)) {
+     window.location.href = appStoreURL;
+   } else if (/android/i.test(userAgent)) {
+     window.location.href = playStoreURL;
+   } else {
+     window.location.href = fallbackURL;
+   }
+</script>
+<p>Redirection en cours...</p>
+</body>
+</html>
